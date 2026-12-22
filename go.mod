@@ -1,6 +1,6 @@
 module github.com/goalgorilla/terraform-provider-ahasend
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/AhaSend/ahasend-go v0.5.0
@@ -29,7 +29,7 @@ require (
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
-	google.golang.org/grpc v1.83.2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260706201446-f0a921348800 // indirect
+	google.golang.org/grpc v1.84.1 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
